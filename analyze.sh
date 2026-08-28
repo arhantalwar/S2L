@@ -10,8 +10,8 @@ else
     echo "CSE students"
     grep 'CSE' students.csv | wc -l
 
-    echo "EE students"
-    grep 'EE' students.csv | wc -l
+    echo "IT students"
+    grep 'IT' students.csv | wc -l
 
     echo "Analyze Completed"
 
